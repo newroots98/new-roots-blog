@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://newroots.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://newroots.netlify.app/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://newroots.netlify.app/contact.html</loc><priority>0.4</priority></url>
+  <url><loc>https://newroots.netlify.app/search.html</loc><priority>0.4</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=life-abroad</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=work-from-home</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=career</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=money</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=self-development</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/category.html?cat=lifestyle</loc><priority>0.7</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-build-a-routine-when-everything-is-new</loc><lastmod>2026-06-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=small-things-that-make-a-new-country-feel-like-home</loc><lastmod>2026-05-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=beginner-friendly-ways-to-start-working-from-home</loc><lastmod>2026-04-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-build-a-remote-work-routine-that-actually-works</loc><lastmod>2026-03-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-start-building-a-career-in-a-new-country</loc><lastmod>2026-02-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-make-your-cv-stand-out-when-applying-abroad</loc><lastmod>2026-01-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=simple-money-habits-that-make-life-abroad-less-stressful</loc><lastmod>2025-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-create-your-first-personal-budget-after-moving-abroad</loc><lastmod>2025-11-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-rebuild-your-confidence-after-a-major-life-change</loc><lastmod>2025-10-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-stop-feeling-behind-when-everyone-seems-ahead</loc><lastmod>2025-09-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=creating-a-life-you-actually-enjoy-in-a-new-country</loc><lastmod>2025-08-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://newroots.netlify.app/article.html?slug=how-to-make-friends-and-build-a-social-life-after-moving-abroad</loc><lastmod>2025-07-08</lastmod><priority>0.8</priority></url>
+</urlset>

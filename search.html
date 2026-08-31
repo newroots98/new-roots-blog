@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search — New Roots</title>
+  <meta name="description" content="Search articles on New Roots." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="index.html" data-brand-link>New<span></span>Roots</a>
+      <nav class="primary-nav" aria-label="Primary" data-primary-nav></nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </a>
+        <button class="icon-btn menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile" data-mobile-nav></nav>
+  </header>
+
+  <main id="main">
+    <header class="page-header wrap">
+      <span class="eyebrow">Search</span>
+      <h1>Find an article</h1>
+    </header>
+    <div class="wrap">
+      <div class="search-input-row">
+        <label class="visually-hidden" for="search-input">Search articles</label>
+        <input id="search-input" type="text" placeholder="Search articles…" data-search-input autocomplete="off" />
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </div>
+      <div class="search-results-list" data-search-results></div>
+    </div>
+    <div style="height:4rem;"></div>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+
+  <script src="config/site.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
